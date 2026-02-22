@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# logs
+logs/
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.envrc
+
+# mac
+.DS_Store
